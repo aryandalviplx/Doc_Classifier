@@ -19,7 +19,6 @@ agents/
       get_gcs_uris.py
       classify_tool.py
 requirements.txt
-tests/               # add tests here
 ```
 
 ## Features
